@@ -61,5 +61,11 @@
     "source-available",
     "aegean-license",
     "commercial-license"
-  ]
+  ],
+  "archived": true,
+  "archived_at": "2026-11-08",
+  "archive_reason": "The 1->End audit is complete; the clinical template library is retired and frozen as a reference",
+  "archive_repo": "AegeanWorks/NeurologyClinicTemplates-TR",
+  "archive_description": "[ARCHIVED] Standardized Turkish anamnesis (patient history) templates for common neurology complaints, helping neurologists, residents and medical students document assessments completely and systematically. Free personal use under AL-1.1; commercial use under ACL-1.0.",
+  "archive_origin": "projects/NeurologyClinicTemplates-TR"
 }
